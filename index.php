@@ -6,6 +6,8 @@
     <title>Intro</title>
 </head>
 <body>
-    <h1>Introduction to PHP</h1>
+    <h1>php 'Introduction to PHP'</h1>
+    <?php phpinfo();?>
+
 </body>
 </html>
